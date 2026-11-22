@@ -49,7 +49,7 @@ const productos = [
   },
 
   {
-    img:"Deuter Speed.png",
+    img:"imagenes/Deuter Speed.png",
     nombre:"🎒 Deuter Speed Lite 13: mochila ligera para tus rutas y escapadas",
     razon:"Para qué llevar una mochila enorme si solo necesitas lo esencial? La Deuter Speed Lite 13 tiene 13 litros de capacidad y pesa solo 390 gramos: una opción compacta para rutas cortas y excursiones de un día.",
     enlace:"https://link.amazon/B08e89D5b",
