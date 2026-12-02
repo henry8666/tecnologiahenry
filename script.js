@@ -30,6 +30,8 @@ const productos = [
       
     ]
   },
+
+ 
  
   {
     img:"imagenes/Ringke .png",
@@ -389,6 +391,23 @@ const solicitados = [
      "imagenes/Gafas4.png",
       "imagenes/Gafas5.png"
       ]
+  },
+
+ {
+    img:"imagenes/coche de control.png",
+    nombre:"🏎️ ¿Buscas un regalo diferente? Descubre este coche teledirigido",
+    razon:"¡La diversión también va sobre ruedas! 🏁 Este coche de control remoto con diseño todoterreno, luces LED y mando de 2,4 GHz puede ser una opción para quienes disfrutan de los vehículos RC.",
+    enlace:"#",
+    ali:"https://s.click.aliexpress.com/e/_c4cgMEbb",
+    galeria: [
+      "imagenes/coche de control1.png",
+      "imagenes/coche de control2.png",
+      "imagenes/coche de control3.png",
+      "imagenes/coche de control4.png",
+      "imagenes/coche de control5.png",
+      "imagenes/coche de control6.png"
+      
+    ]
   },
  {
     img:"imagenes/BOYHOM 5.png",
