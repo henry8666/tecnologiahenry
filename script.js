@@ -396,7 +396,7 @@ const solicitados = [
  {
     img:"imagenes/coche de control.png",
     nombre:"🏎️ ¿Buscas un regalo diferente? Descubre este coche teledirigido",
-    razon:"¡La diversión también va sobre ruedas! 🏁 Este coche de control remoto con diseño todoterreno, luces LED y mando de 2,4 GHz puede ser una opción para quienes disfrutan de los vehículos RC.",
+    razon:"La diversión también va sobre ruedas 🏁 Este coche de control remoto con diseño todoterreno luces LED y mando de 2,4 GHz puede ser una opción para quienes disfrutan de los vehículos RC.",
     enlace:"#",
     ali:"https://s.click.aliexpress.com/e/_c4cgMEbb",
     galeria: [
