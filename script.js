@@ -31,6 +31,23 @@ const productos = [
     ]
   },
 
+       {
+    img:"imagenes/Cartera para Hombre.png",
+    nombre:"Cartera gruesa o cartera inteligente? 12 tarjetas, monedas y RFID",
+    razon:"Tu cartera no tiene que abultar. Esta cartera Manmaxim guarda hasta 12 tarjetas, tiene compartimento para monedas y ventana para el DNI, y bloquea el escaneo RFID para proteger tus tarjetas.",
+    enlace:"https://link.amazon/B04NLPfW2",
+    ali:"#",
+    galeria: [
+      "imagenes/Cartera para Hombre1.png",
+      "imagenes/Cartera para Hombre2.png",
+      "imagenes/Cartera para Hombre3.png",
+      "imagenes/Cartera para Hombre5.png",
+      "imagenes/Cartera para Hombre6.png",
+      "imagenes/Cartera para Hombre7.png"
+      
+    ]
+  },
+
  
  
   {
