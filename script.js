@@ -31,6 +31,23 @@ const productos = [
     ]
   },
 
+   {
+    img:"imagenes/iPhone 18 Pro.png",
+    nombre:"Se te resbala el móvil? Esta funda lleva anillo MagSafe",
+    razon:" Funda SUPCASE con soporte MagSafe, agarre antideslizante y control de cámara.",
+    enlace:"https://link.amazon/B0bFfLcFo",
+    ali:"#",
+    galeria: [
+      "imagenes/iPhone 18 Pro1.png",
+      "imagenes/iPhone 18 Pro2.png",
+      "imagenes/iPhone 18 Pro3.png",
+      "imagenes/iPhone 18 Pro4.png",
+      "imagenes/iPhone 18 Pro5.png",
+      "imagenes/iPhone 18 Pro7.png"
+      
+    ]
+  },
+
        {
     img:"imagenes/Cartera para Hombre.png",
     nombre:"Cartera gruesa o cartera inteligente? 12 tarjetas, monedas y RFID",
